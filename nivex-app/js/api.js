@@ -21,7 +21,7 @@ function normalizeReading(r, device) {
   // Calcular el porcentaje usando la distancia del sensor
   if (device && out.distancia_cm != null && device.altura_cm > 0) {
     out.nivel_pct =
-      ((device.altura_cm - Number(out.distancia_cm)) / device.altura_cm) * 100;
+      (Number(out.distancia_cm) / device.altura_cm) * 100;
   }
 
   // Mantener el porcentaje entre 0 y 100
